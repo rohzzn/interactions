@@ -1,5 +1,7 @@
 # Interaction Design Challenge
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 ![Interaction Design Challenge](https://hebbkx1anhila5yf.public.blob.vercel-storage.com/489_1x_shots_so-cZMrQAPcag734fBzTmS4YP3IFa4A0r.png)
 
 A 7-day interaction design challenge showcasing creative UI components and animations. Each day features a unique interactive element designed to push the boundaries of user experience and visual design.
